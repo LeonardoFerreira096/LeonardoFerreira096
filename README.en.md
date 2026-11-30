@@ -1,4 +1,4 @@
-<img src="banner.png" alt="Leonardo Costa Ferreira, Back-end Developer: Java, Spring Boot and Node.js" width="100%">
+<img src="banner.svg" alt="Leonardo Costa Ferreira, Desenvolvedor Back-end Java, Spring Boot e Node.js" width="100%">
 
 [Português](README.md) · **English**
 
